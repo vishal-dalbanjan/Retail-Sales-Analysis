@@ -33,9 +33,8 @@ To demonstrate practical skills in data analysis, SQL querying, dashboard develo
 ## Power BI Dashboard
 
 ### Retail Sales Overview
-![Retail Sales Overview]
-(Retail%20Sales%20Overview%201.png)
+![Retail Sales Overview](./Retail%20Sales%20Overview%201.png)
 
 ### Business Insights
 ![Business Insights]
-(Retail%20Sales%20Overview%202.png)
+(./Retail%20Sales%20Overview%202.png)
