@@ -15,11 +15,11 @@ An end-to-end retail sales analysis project using Excel, MySQL and Power BI to a
 - **Power BI:** Interactive dashboards and business insights
 
 ## Key Business Findings
-1. Giza recorded the highest branch revenue.
-2. Food and Beverages generated the highest product-line revenue.
-3. E-wallet was the most-used payment method.
-4. Members generated more revenue than Normal customers.
-5. Health and Beauty recorded the lowest product-line revenue.
+1. Giza recorded the highest branch revenue **110,568.71**.
+2. Food and Beverages generated the highest product-line revenue of **56,144.84**.
+3. E-wallet was the most-used payment method, with **345 transactions**.
+4. Members generated **189,694.76** in revenue, compared with **133,271.99** from Normal customers.
+5. Health and Beauty recorded the lowest product-line revenue of **49,193.74**.
 
 ## Project Structure
 - `01_Dataset` – Original dataset
