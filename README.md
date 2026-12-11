@@ -30,10 +30,12 @@ An end-to-end retail sales analysis project using Excel, MySQL and Power BI to a
 ## Project Objective
 To demonstrate practical skills in data analysis, SQL querying, dashboard development and translating data into actionable business recommendations.
 
-## Retail Sales Overview
+## Power BI Dashboard
+
+### Retail Sales Overview
 ![Retail Sales Overview]
 (Retail%20Sales%20Overview%201.png)
 
-## Business Insights
+### Business Insights
 ![Business Insights]
 (Retail%20Sales%20Overview%202.png)
